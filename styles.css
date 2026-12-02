@@ -664,6 +664,11 @@ footer .drift{top:-70px;height:110px}
 .drift .d-front{opacity:.42}
 /* судьи */
 .judges-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:44px 26px;margin-bottom:40px}
+.dev-credit span{font-size:.5rem!important;letter-spacing:.14em!important;opacity:.7}
+.dev-credit b{font-size:.68rem!important;font-weight:500!important;color:var(--muted)!important;text-shadow:none!important;letter-spacing:.02em!important}
+.dev-credit:hover b{color:var(--ice-2)!important}
+@media(max-width:900px){.dev-credit span{font-size:.42rem!important}.dev-credit b{font-size:.6rem!important}}
+@media(max-width:400px){.dev-credit span{font-size:.4rem!important}.dev-credit b{font-size:.56rem!important}}
 .judge-card{position:relative;border-radius:20px;background:linear-gradient(180deg,rgba(16,34,54,.78),rgba(7,16,28,.82));border:1px solid var(--line);text-align:center;box-shadow:0 10px 40px rgba(0,0,0,.45)}
 .judge-card .master-img{border-radius:20px 20px 0 0;overflow:hidden}
 .judge-card .master-info{padding:18px 16px 24px}
